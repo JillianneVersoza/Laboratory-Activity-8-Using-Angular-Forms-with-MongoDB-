@@ -1,0 +1,84 @@
+.pokedex-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  border-bottom: 3px solid pink;
+  padding-bottom: 5px;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* The Square Form */
+form {
+  background: #ffffff;
+  width: 350px; 
+  padding: 30px;
+  border: 1px solid #eee;
+  border-top: 10px solid pink; 
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: pink;
+  background-color: #fffafa;
+}
+
+button {
+  padding: 14px;
+  background-color: pink;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  background-color: #e0e0e0;
+  cursor: not-allowed;
+}
+
+/* List Items */
+.pokemon-card {
+  width: 350px;
+  background: #fff;
+  margin-top: 12px;
+  padding: 15px;
+  border: 1px solid #f0f0f0;
+  border-left: 6px solid pink;
+  border-radius: 8px;
+  box-sizing: border-box;
+  text-align: left;
+}

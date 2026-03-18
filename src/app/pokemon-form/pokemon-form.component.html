@@ -1,0 +1,19 @@
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <input formControlName="name" placeholder="Name">
+  <input formControlName="type" placeholder="Type">
+  <input type="number" formControlName="level" placeholder="Level">
+  <input formControlName="nature" placeholder="Nature">
+  <button type="submit" [disabled]="!form.valid">Add Pokemon</button>
+</form>
+
+<hr>
+
+<h2>Gary's Winning Team</h2>
+
+@for (p of pokemonService.pokemonList(); track p._id) {
+  <div class="card">
+    <p>{{ p.name }} | {{ p.type }} | {{ p.level }} | {{ p.nature }}</p>
+  </div>
+} @empty {
+  <p>No Pokemon recorded.</p>
+}
